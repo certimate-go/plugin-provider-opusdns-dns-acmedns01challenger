@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "opusdns-dns",
+  "access_provider_type": "opusdns-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "opusdns-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.opusdns-dns.name",
+  "description": "ACME DNS-01 via OpusDNS."
+}

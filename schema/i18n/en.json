@@ -1,0 +1,6 @@
+{
+  "plugin.opusdns-dns.name": "OpusDNS",
+  "plugin.opusdns-dns.description": "ACME DNS-01 via OpusDNS.",
+  "plugin.opusdns-dns.access.apiKey": "API key (format: opk_...)",
+  "plugin.opusdns-dns.config.httpTimeout": "API request timeout in seconds"
+}
